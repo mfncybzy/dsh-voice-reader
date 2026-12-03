@@ -1,0 +1,21 @@
+- insert:
+    - id: voice-reader
+      name: 'dsh-voice-reader'
+      config:
+        enabled: true
+        # 二选一填 API Key：
+        #   1) 直接写在下边的 apiKey 里（Schemas 里配置也可）
+        #   2) 写一个 .env 文件，里面放 VOLC_API_KEY=xxxx / VOLC_TTS_VOICE=xxx，再把路径填到 envFile
+        # 注意：仓库里不要提交任何真实 Key。
+        apiKey: ''
+        envFile: ''
+        # 音色 ID；留空用默认 zh_female_vv_uranus_bigtts。
+        # S_ 开头表示声音复刻资源（seed-icl-2.0），否则走 seed-tts-2.0。
+        voice: ''
+        # 豆包 speech_rate：-50..100，0 为正常语速，100 约 2 倍速。
+        # 25 约 1.25 倍速；想更快改成 50（1.5 倍）或 100（2 倍）。
+        speed: 25
+        minChars: 4
+        maxChars: 220
+        maxPending: 6
+        timeoutMs: 45000

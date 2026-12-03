@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "语音朗读",
+    "description": "回复边生成边朗读，每条回答下还有一键从头朗读；Host 侧调用豆包语音合成，页面按句播放。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice reader",
+    "description": "Reads assistant replies aloud while they stream, plus a per-answer button that reads one finished reply from the start.",
+    "detail": "docs/DETAIL.md"
+  }
+}

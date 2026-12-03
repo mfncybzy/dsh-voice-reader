@@ -1,0 +1,52 @@
+{
+  "name": "dsh-voice-reader",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Speak assistant replies while they stream, or read one finished reply from the start, using Doubao (Volcengine) TTS",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "tts",
+    "text-to-speech",
+    "voice",
+    "volcengine",
+    "doubao"
+  ],
+  "license": "MIT",
+  "author": "mfncybzy <357656782+mfncybzy@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mfncybzy/dsh-voice-reader.git"
+  },
+  "homepage": "https://github.com/mfncybzy/dsh-voice-reader#readme",
+  "bugs": {
+    "url": "https://github.com/mfncybzy/dsh-voice-reader/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
